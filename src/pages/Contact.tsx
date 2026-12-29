@@ -123,15 +123,6 @@ export const Contact: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <motion.div
-              whileHover={{ y: -5 }}
-              className="p-6 bg-dark-secondary/15 backdrop-blur-md rounded-lg border border-automation/40 hover:border-automation/70 transition-all duration-300"
-            >
-              <h3 className="text-xl font-semibold text-automation mb-3">Current Role</h3>
-              <p className="text-body-md text-gray-300">
-                DevOps Engineer Intern at Springer Capital (Feb 2026 – May 2026).
-              </p>
-            </motion.div>
 
             <motion.div
               whileHover={{ y: -5 }}

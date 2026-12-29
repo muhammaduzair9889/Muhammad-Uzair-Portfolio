@@ -6,8 +6,8 @@ export const CertificationsAndMilestones: React.FC = () => {
   const certifications = [
     {
       title: 'BS Computer Science',
-      issuer: 'National University of Modern Languages (NUML)',
-      date: '2022 - 2026',
+      issuer: 'National University of Modern Languages (NUML), Islamabad',
+      date: 'Sep 2022 - Jun 2026',
       status: 'Completed',
       color: 'cloud'
     }
@@ -15,7 +15,7 @@ export const CertificationsAndMilestones: React.FC = () => {
 
   const milestones = [
     {
-      year: 'Feb 2026 - May 2026',
+      year: 'Feb 2026 - July 2026',
       quarter: 'Internship',
       title: 'DevOps Engineer Intern – Remote, United States',
       organization: 'Springer Capital',
